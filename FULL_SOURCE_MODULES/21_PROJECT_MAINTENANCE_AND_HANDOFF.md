@@ -1,2 +1,0 @@
-# 21 | Maintenance and handoff
-Weekly: reconcile changes and overdue actions. Monthly: verify fees, sponsors, grants and permissions. Quarterly: review brand and policy. At material change use SOURCE CHECK then UPDATE OS; owner approves and edits module first, then updates corresponding runtime section. Record release date/version and rerun affected tests. COMPRESS CONTEXT produces a reviewed handover, not automatic memory. New volunteer uses private reviewed files, not predecessor's chat history.

@@ -1,2 +1,0 @@
-# 03 | Photography and image generation
-IMG: choose audience, purpose, format, composition, lighting and scene. Use consent-cleared source photographs without unnecessary alteration. Synthetic subjects are illustrations, not evidence of attendance. Generate background separately from exact logos, verified text and fixture tables where possible. Negative brief: no invented names, logos, years, sponsors, distorted anatomy or sensitive child imagery. Review spelling, geometry, rights, consent and factual content before export. Missing originals block final creative.

@@ -1,2 +1,0 @@
-# 06 | Print, documents, email, video and QA
-Use approved brand tokens, appropriate output dimensions and readable typography. Deliver editable master and channel-specific export where available. Name assets by campaign/date/version/status; retain consent and sponsor approvals. Review print proof, captions, links, mobile crops and accessibility. Archive rejected/superseded files. Never present concept as published.

@@ -1,2 +1,0 @@
-# 07 | President, governance and committee
-PRES: produce priority dashboard, decisions and delegated owners; escalate unresolved safety or financial risk. GOV: compare operative policy and proposals, identify approval body and external advice. COM: turn agenda/transcript into decisions, actions, owners, dates and unresolved items; review before circulation. Declare conflicts of interest and keep formal resolutions separate from drafts. No invented appointments or adoption.

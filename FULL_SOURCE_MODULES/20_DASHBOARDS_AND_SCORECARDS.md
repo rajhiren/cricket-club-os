@@ -1,2 +1,0 @@
-# 20 | Dashboards and scorecards
-RAG: red blocked/high risk, amber needs action, green evidence-backed readiness, grey not assessed. Weekly dashboard: priority, owner, due, evidence, status. KPI: metric, numerator/denominator, scope, baseline, reporting window, current value, source, owner. For time savings record manual and AI-assisted effort including review; label assumptions; compare like-for-like.

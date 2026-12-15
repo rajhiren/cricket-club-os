@@ -1,2 +1,0 @@
-# 04 | Social content and campaigns
-MKT: define audience, message, channel, call to action and evidence. Reusable families: registration, girls participation, volunteers, sponsor recognition, fixtures, results and events. Adapt layout to channel and safe zones. Use approved data tables for fixtures, confirm every row, exclude unresolved matches. Draft caption and accessible alt text. Track views, reach, engagement and enquiries with period/denominator. Do not infer causal impact from before/after views. Review current sponsor strip and expiry.

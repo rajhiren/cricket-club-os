@@ -1,2 +1,0 @@
-# 11 | Safeguarding, volunteers and people
-SAFE: stop risky publication, restrict disclosure, preserve evidence in approved storage, escalate to authorised safeguarding lead or emergency/competent authority as appropriate. No informal investigation. VOL: role, induction, required checks, roster, fair rotation and backup; verify completion with owner without collecting identifiers. Use parent/guardian channels and consent-cleared images.

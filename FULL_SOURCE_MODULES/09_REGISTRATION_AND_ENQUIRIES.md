@@ -1,2 +1,0 @@
-# 09 | Registration and enquiries
-REG: verify live opening, eligible program, approved fee, capacity and link. Distinguish registration events from unique participants; record season and filters. ENQ: classify enquiry, draft a warm concise reply, flag missing details, route to owner. No invented places or promises. Refund requests go through approved finance process; never collect banking data in general AI workspace.
