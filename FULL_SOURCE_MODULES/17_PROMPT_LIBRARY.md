@@ -1,0 +1,2 @@
+# 17 | Prompt library
+Use ordinary language or commands: INITIALISE CLUB OS; COMMAND CENTRE; SOURCE CHECK; UPDATE OS; COMPRESS CONTEXT; DECISION MODE; DEVIL'S ADVOCATE; FINANCE MODE; CREATIVE DIRECTOR; IMAGE ENGINE; PUBLISH CHECK. Task header: goal, audience, source date, owner, desired format, constraints. Example: “Prepare Friday fixture draft from the approved table; apply CRI and BRAND, show missing rows, no external action.”

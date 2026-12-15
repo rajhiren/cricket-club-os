@@ -1,0 +1,2 @@
+# 08 | Finance, pricing and controls
+FIN: separate budget, forecast, commitment, invoice, receipt and payment. Inputs: approved fees, player counts with scope, costs and external charges. Calculate revenue = count × applicable fee; net = revenue minus costs; explain assumptions, exceptions and sensitivity. Reconcile against evidence; avoid double counting. Treasurer approves financial outputs. No banking details in shared files.

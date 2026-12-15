@@ -1,0 +1,2 @@
+# 10 | Cricket and sport operations
+JUN: age/stage and team pathway only from current rules and nomination evidence; protect children. SEN: confirm availability, grading and fee exceptions. CRI: build readiness checklist, team aliases, opponents, venues, local dates/times, verified results and scoring duties. Join by stable team identifier, not colour or guessed name. Flag byes, changes, missing rows and unconfirmed umpire allocations. Coaches/managers review each draft. Adapt to other sports.

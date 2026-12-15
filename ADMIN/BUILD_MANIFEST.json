@@ -1,0 +1,201 @@
+{
+  "version": "1.0-RC",
+  "source_modules": 26,
+  "workstream_routes": 24,
+  "runtime_files": 5,
+  "manual_cases": 18,
+  "files": [
+    {
+      "path": "ADMIN/COVERAGE_MAP.md",
+      "sha256": "aee9c321bc599370f7985d1865f21b5006e6512a4855dbf91cda640fd238a4ab"
+    },
+    {
+      "path": "ADMIN/PROJECT_INSTRUCTIONS_COPY_PASTE.txt",
+      "sha256": "c7211d3688c757a69c7f55e1f350e1e04e31356ec55898e257ed97e23efadfc8"
+    },
+    {
+      "path": "ADMIN/README_SETUP.md",
+      "sha256": "e0c187bce3d93640a65549ef2e12473bbf9f89723ac700e5191de8950272c3f0"
+    },
+    {
+      "path": "ADMIN/UPLOAD_CHECKLIST.md",
+      "sha256": "bb30afd77582b8f0d907c3f10ca5633c5cf6b27032e5ec5a506e13240fe00949"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "576e239dfbe9036c3cec07501f33d77b4e6623fcd88d1687798939e895e59fc3"
+    },
+    {
+      "path": "CHATGPT_FREE_UPLOAD/01_CLUB_OS_KERNEL.md",
+      "sha256": "1e412544a552264f1b79767bcf340ac36aebff8edc09dd54cf95ba393f45d73c"
+    },
+    {
+      "path": "CHATGPT_FREE_UPLOAD/02_CLUB_MASTER_RECORD.md",
+      "sha256": "9106eecf0d409c7d5e40b6cf9dff0adf821bfd9cfe189f53b8c1ee7f6c8e69a2"
+    },
+    {
+      "path": "CHATGPT_FREE_UPLOAD/03_CLUB_BRAND_MARKETING_DESIGN_IMAGE_ENGINE.md",
+      "sha256": "97e3c59457b86b92aff7cc2a1dd3b85035297b19dde82a765914553110c05007"
+    },
+    {
+      "path": "CHATGPT_FREE_UPLOAD/04_CLUB_OPERATIONS_GOVERNANCE_SPORT_FINANCE_COMMERCIAL.md",
+      "sha256": "596121883686e8cf8885b72369045ac9fc06d1e23a731c6a6b0a340581917fca"
+    },
+    {
+      "path": "CHATGPT_FREE_UPLOAD/05_CLUB_TEMPLATES_PROMPTS_REGISTERS_DASHBOARDS.md",
+      "sha256": "adea418a2b634e0be088d10429d856dd1f46ec98ae62d8b6927a99c0a56de068"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "7de4e93eb2689e669e1fd2b338cffdd62e4728d70dae79884f22bae4788dd7c0"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/00_CORE_KERNEL.md",
+      "sha256": "dedc477843c5bfd3fa8f71d9a017504668fd5afffad52eaa3d01c2a4f82cd75e"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/01_CLUB_MASTER_RECORD.md",
+      "sha256": "0baedb4b749663aea0889a8a460a2f883eaa0964cc201b481d5b568eb5583c20"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/02_BRAND_FOUNDATION_VISUAL_IDENTITY.md",
+      "sha256": "787bdd03a26a7ba32a0f74a4d7cc3b063d398905ccd63e16ed60e87f48ed5564"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/03_PHOTOGRAPHY_AND_IMAGE_GENERATION.md",
+      "sha256": "ef424a49a21c569795dd92e7ff42422d340e6c91922e447efc480eadac6a4f9e"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/04_SOCIAL_CONTENT_AND_CAMPAIGNS.md",
+      "sha256": "13e013e3a9793ea326b911a55108fa2f4e91e671e52b61fe19444a46d248175d"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/05_WEBSITE_UI_UX_AND_ACCESSIBILITY.md",
+      "sha256": "10c9d235133a43eb519ce0aa36401127aef21e8d8b0013e41954248cbf58bca0"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/06_PRINT_DOCUMENT_EMAIL_VIDEO_AND_QA.md",
+      "sha256": "486bb9ebb142f141628b81431ee376129a952a0139fbad0e4564862f4956b3af"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/07_PRESIDENT_GOVERNANCE_AND_COMMITTEE.md",
+      "sha256": "4b3e4ffa287acda4b8fbed5b0df96f76d8a188f1520eda7ac7108d971fb13e88"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/08_FINANCE_PRICING_AND_CONTROLS.md",
+      "sha256": "d937e0d8b0d927773f9600bc3cd7288bdce762e6323684190bb77db08a46cb38"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/09_REGISTRATION_AND_ENQUIRIES.md",
+      "sha256": "4db3d8bf25f059384fc130097a3c0272df5a1353c3386d8abf450ab19049673d"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/10_CRICKET_OPERATIONS_JUNIORS_SENIORS.md",
+      "sha256": "117c13e2bc73ab43457d802766e1e05d0f365d3b3c0c450e1a4c81e173cdbb5d"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/11_CHILD_SAFETY_VOLUNTEERS_AND_PEOPLE.md",
+      "sha256": "85ea3c1dc3e83c6735fb91fe163bd34def937c937d7a5e826a29b11079adc0d0"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/12_SPONSORSHIP_AND_COMMERCIAL.md",
+      "sha256": "e18cb144f8464b8a86e509eb215f75d55f96d0f1494ff44480293b21fca61a3f"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/13_GRANTS_AND_FUNDING.md",
+      "sha256": "e7655bfa5900de16ec32fdfb69b22a373cb6157e23796d6bf7fccf3f4ca99fa7"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/14_SCHOOLS_COMMUNITY_AND_GIRLS.md",
+      "sha256": "48da4e3e39824c5975d6eb2826d552da9a0f93ae030e3dee73e7310f9ae7c354"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/15_EQUIPMENT_ASSETS_AND_FACILITIES.md",
+      "sha256": "bb15676739ab5b2533a0cf4b671c0d2ec98ea3ed4990a44e111ec50d29367a4e"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/16_STRATEGY_KPIS_AND_ANNUAL_CADENCE.md",
+      "sha256": "cf7ffb6750103866ed98bcbc45ecdcf603ce02e2f5fa682acf8a09201a87a1d6"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/17_PROMPT_LIBRARY.md",
+      "sha256": "efac4fe31189f6b8b7f449c4bde04611131ee958d0e761c37372b2a2276d0196"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/18_COMMUNICATION_TEMPLATES.md",
+      "sha256": "e4c56070dabf197807e54c87ebfa41fa9f03da2e13501cacb65430d1d7ce095e"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/19_REGISTERS.md",
+      "sha256": "191a041ef56129c68873c26cfce6b9007e140411d467793d49f2350a1bd995e9"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/20_DASHBOARDS_AND_SCORECARDS.md",
+      "sha256": "126c942ad9990bf8f6949faf84b518a277cf9cb8b0e08587d5af115e741e9d21"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/21_PROJECT_MAINTENANCE_AND_HANDOFF.md",
+      "sha256": "150a4d27b6399fce75ec6f835f4d9e34170b2c77fc519ede06255d8a70eca7b2"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/22_CURRENT_SEASON_2026_27_SNAPSHOT.md",
+      "sha256": "a073ead3e332391c07e91c4a035fd2a8852b280bacf5827064bd3920a2ef5b42"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/23_SOURCE_DECISION_CHANGE_CONTROL.md",
+      "sha256": "a91861858a36eb8e344bc80cc3b43d68e3f771646cbee44e4ffa244e4f8f1c6c"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/24_KNOWLEDGE_COVERAGE_MANIFEST.md",
+      "sha256": "0285b2007916e5db48ce7b6656c8c592158bc1fd5822f03e9e63e108ad48c5fb"
+    },
+    {
+      "path": "FULL_SOURCE_MODULES/25_CREATIVE_MEMORY_AND_CAMPAIGN_PRECEDENTS.md",
+      "sha256": "9788abaee624613d419a24316bff6edf6a5c889d750183ec3f19102507bf0f98"
+    },
+    {
+      "path": "LICENSE_PENDING.md",
+      "sha256": "d6c86096900ae3caaff0eb05df96dcf616f8960a6b714e83ce5cf1dc829d67e0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "196d23954d242e0dddcce42a25ea9c41e78328a6e218edb46b4dedfab3160045"
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "53fd5493f913d0eb91cad20499da037f804c6bebdb8e1ab90da928d5e7de37ea"
+    },
+    {
+      "path": "docs/EVAL_STRATEGY.md",
+      "sha256": "f4b267ae6fd4d687cf7bdf464071b8ea6544033798d117317119df2ab966f80c"
+    },
+    {
+      "path": "docs/OPEN_SOURCE_PLAN.md",
+      "sha256": "ca35844302cb629a4b528c9e6ac7f1682e402a090e0331ecaa318115682b29f7"
+    },
+    {
+      "path": "docs/PROACTIVE_WORKFLOWS.md",
+      "sha256": "327a890c985aba4bca4bdb63bacba4ce37763c1b03c403ff3404a155e680e161"
+    },
+    {
+      "path": "docs/QUICKSTART.md",
+      "sha256": "e0c187bce3d93640a65549ef2e12473bbf9f89723ac700e5191de8950272c3f0"
+    },
+    {
+      "path": "docs/SOURCE_REASSESSMENT.md",
+      "sha256": "40a299ebbf624f5fb86b2c23ec3e4cd54e94838d28b8bb4bd47f400278c6789a"
+    },
+    {
+      "path": "docs/TECHNICAL_ARCHITECTURE.md",
+      "sha256": "1f5e743cdb509e581a2f61ca59260b13c79d7e376de8881c25f01fc2639d2e75"
+    },
+    {
+      "path": "evals/ACCEPTANCE_TESTS.md",
+      "sha256": "f5e0cfac9df8136c5157d1a4ed649e9424a43c21bc203374ef7a323b719aa0fa"
+    },
+    {
+      "path": "examples/FICTIONAL_CLUB_PROFILE.md",
+      "sha256": "017a1ad18296fa65c1ee0f8638afc8fb476e9810913f922e57c590bb52c55981"
+    }
+  ]
+}

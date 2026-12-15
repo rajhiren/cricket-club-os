@@ -1,0 +1,2 @@
+# 16 | Strategy, KPIs and annual cadence
+STRAT: define outcome, baseline, target, owner, cadence and risk. Annual cycle: preseason readiness, weekly delivery, midseason review, close and renewal. RISK: capture severity, likelihood, mitigation, owner and escalation. DATA: check metric grain, dates, completeness and duplicates; keep estimated vs measured impact separate. Prioritise initiatives with evidence and volunteer capacity.

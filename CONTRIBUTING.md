@@ -1,0 +1,3 @@
+# Contributing
+
+Propose one clear change to a skill, template, setup step or acceptance case. Explain the volunteer need and expected behaviour. Use fictional evidence only. Include a manual test and expected result, indicate privacy/safety effects, and request maintainer review. Do not publish real club data, logos or copyrighted materials. Keep the no-code default intact. Changes to authority, state or approval rules require explicit review and rerunning relevant cases. Be respectful; focus on accessible community benefit. The maintainer will publish contribution and security contacts before public release.
