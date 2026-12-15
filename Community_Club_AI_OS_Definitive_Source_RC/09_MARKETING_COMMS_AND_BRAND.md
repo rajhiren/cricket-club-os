@@ -1,7 +1,7 @@
 # Marketing, Communications and Brand
 
 ## Brand direction
-Box Hill Brumbies should appear:
+[Your Club] should appear:
 - energetic
 - welcoming
 - community-led

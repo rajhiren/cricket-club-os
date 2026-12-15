@@ -1,7 +1,7 @@
 # Claude Web UI Upload Checklist
 
 ## Create project
-Project name: `Box Hill Brumbies Cricket Club OS`
+Project name: `[Your Club] OS`
 
 ## Paste into Project Instructions
 Copy the full content of:
@@ -15,7 +15,7 @@ Priority order:
 1. current constitution
 2. current committee list
 3. approved current-season registration fees
-4. HDCA 2026/27 competition and fee documents
+4. local association 2026/27 competition and fee documents
 5. current budget
 6. current sponsorship package
 7. signed sponsor agreements

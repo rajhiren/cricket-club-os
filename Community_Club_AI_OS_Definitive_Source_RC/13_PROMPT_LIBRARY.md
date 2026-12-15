@@ -18,10 +18,10 @@ Using the latest action register, finance summary and workstream updates, create
 - an action table
 
 ## Registration pricing
-Build junior and senior registration pricing using the latest competition fees, uniforms, team costs, player counts and sponsorship assumptions. Show low, expected and high registration scenarios, break-even points and recommended fees. Do not double-count costs included in the HDCA team operations fee.
+Build junior and senior registration pricing using the latest competition fees, uniforms, team costs, player counts and sponsorship assumptions. Show low, expected and high registration scenarios, break-even points and recommended fees. Do not double-count costs included in the local association team operations fee.
 
 ## Sponsor proposal
-Create a sponsor proposal for [organisation]. First assess strategic fit, likely business objective, suitable tier, benefits the club can genuinely deliver, conflicts and recommended term. Then draft a concise proposal in the Box Hill Brumbies tone.
+Create a sponsor proposal for [organisation]. First assess strategic fit, likely business objective, suitable tier, benefits the club can genuinely deliver, conflicts and recommended term. Then draft a concise proposal in the [Your Club] tone.
 
 ## Grant application
 Assess this grant guideline against the club's current needs. Create an eligibility assessment, recommended project, outcomes, budget, evidence plan, risks and a draft application. Clearly mark any unanswered questions.

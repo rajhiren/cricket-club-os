@@ -1,0 +1,7 @@
+private/
+private-*/
+*.zip
+source-documents/**
+!source-documents/**/
+!source-documents/**/.keep
+.env

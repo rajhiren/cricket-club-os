@@ -26,9 +26,9 @@ Working team scenarios have included:
 - Senior Synthetic
 - Senior Turf
 
-The exact divisions, player counts and nominations must be confirmed from the latest HDCA and club records.
+The exact divisions, player counts and nominations must be confirmed from the latest local association and club records.
 
-## HDCA operational cost context
+## local association operational cost context
 Current working understanding is that the team operations fee may include:
 - match balls
 - umpire payments
@@ -36,7 +36,7 @@ Current working understanding is that the team operations fee may include:
 - ground hire
 - CASP fee
 
-Confirm against the latest HDCA document before using in a final budget.
+Confirm against the latest local association document before using in a final budget.
 
 ## Team formation principles
 - safe and age-appropriate placement
@@ -50,7 +50,7 @@ Confirm against the latest HDCA document before using in a final budget.
 - no promises before grading and team confirmation
 
 ## Uniform principles
-- HDCA compliant
+- local association compliant
 - approved club colours
 - sponsor placements consistent with signed packages
 - logos unchanged unless written permission exists

@@ -3,29 +3,19 @@
 ## Financial objective
 Set fair, competitive fees while ensuring each program and team is financially sustainable.
 
-## Historical fees, 2025/26
-| Category | Fee |
-|---|---:|
-| Stage 1 | $270 |
-| Stage 2 | $270 |
-| Stage 3 | $280 |
-| Seniors | $390 |
+## Historical fees
+[Enter approved prior-season fee schedule privately; never use as current without confirmation.]
 
-## 2026/27 pricing objectives
-- Stage 1 below $200 where financially responsible
-- Stage 2 and Stage 3 competitive with nearby clubs
+## Current-season pricing objectives
+- affordable junior fees where financially responsible
+- competitive fees
 - seniors at least break-even
 - transparent inclusions
-- no double-counting of costs already covered by HDCA team fees
+- no double-counting of costs already covered by team fees
 - sponsorship used strategically, not as a substitute for basic financial control
 
-## Working assumptions previously used
-- uniform allowance: approximately $30 per player
-- training gear already purchased
-- website cost currently treated as free
-- presentation costs may be sponsorship-supported
-- annual sponsorship target previously estimated around $5,000, but current pipeline may exceed this
-
+## Working assumptions
+[Record dated assumptions for uniform, equipment, website, presentation and sponsorship costs privately.]
 All assumptions require current verification.
 
 ## Pricing model
@@ -51,6 +41,5 @@ Show:
 - protect player and parent data
 
 ## Enquiry response rule
-For Summer 2026/27:
-- junior enquiries can be directed to open junior registration when confirmed
-- senior enquiries should be told registrations are expected to open separately, currently planned for the relevant week, unless the latest update confirms they are live
+Verify the latest approved junior and senior registration status separately. Do not provide an unverified link or promise a place.
+

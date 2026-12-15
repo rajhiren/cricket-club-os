@@ -4,9 +4,9 @@
 Season: Summer 2026/27
 
 ## Registration status
-- Junior registration: open, subject to latest club confirmation
-- Senior registration: not yet open at the time of this brief, expected to open separately during the relevant week
-- Claude must not claim senior registration is open without a newer confirmed instruction
+- Juniors: [Verify latest approved status]
+- Seniors: [Verify latest approved status]
+- Do not claim either is open without confirmation.
 
 ## Key season objectives
 - improve junior affordability
@@ -20,13 +20,7 @@ Season: Summer 2026/27
 - grow registrations beyond recent participation levels
 
 ## Known completed or progressed items
-- bank access and signatories progressed for Hiren and Asad
-- sponsorship contracts sent to selected partners including A2Z, DLW and Belle
-- sponsor meetings held with selected prospects
-- junior pricing draft prepared
-- volunteer expression of interest promoted
-- HDCA constitution SGM process considered
-- website and registration campaigns underway
+[Record evidence-backed milestones and approval status privately. Do not carry historical club-specific progress into a new instance.]
 
 ## Working team scenarios seen in prior planning
 Multiple draft combinations have been discussed for Stage 1, Stage 2, Stage 3, Senior Synthetic and Senior Turf. Do not treat any specific combination as final without the latest nomination or registration data.

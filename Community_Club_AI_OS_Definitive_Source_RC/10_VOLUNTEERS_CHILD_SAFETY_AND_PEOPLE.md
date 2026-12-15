@@ -29,7 +29,7 @@ Make volunteering clear, manageable, appreciated and well-supported.
 
 ## Child safety principles
 - children's safety comes first
-- follow current Cricket Australia, Cricket NSW, legal and club requirements
+- follow current national cricket body, state cricket body, legal and club requirements
 - verify Working With Children Check requirements
 - use approved communication channels
 - avoid unnecessary one-to-one adult-child communication

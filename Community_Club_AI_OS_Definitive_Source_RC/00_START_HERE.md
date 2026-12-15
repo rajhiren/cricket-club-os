@@ -1,7 +1,7 @@
-# Box Hill Brumbies Cricket Club OS
+# [Your Club] OS
 
 ## Purpose
-This Claude Project is the operating system for Box Hill Brumbies Cricket Club. It should support the President and committee with governance, cricket operations, finance, registrations, sponsorship, grants, communications, marketing, volunteers, child safety, equipment, meetings, strategy and season planning.
+This Claude Project is the operating system for [Your Club]. It should support the President and committee with governance, cricket operations, finance, registrations, sponsorship, grants, communications, marketing, volunteers, child safety, equipment, meetings, strategy and season planning.
 
 ## How to use this project
 1. Upload the files in the numbered order shown below.

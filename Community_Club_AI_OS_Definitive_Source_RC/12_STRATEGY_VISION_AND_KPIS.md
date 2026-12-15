@@ -1,7 +1,7 @@
 # Strategy, Vision and KPIs
 
 ## Strategic intent
-Develop Box Hill Brumbies into a trusted, inclusive and financially sustainable community sports club with strong junior, senior and girls cricket pathways.
+Develop [Your Club] into a trusted, inclusive and financially sustainable community sports club with strong junior, senior and girls cricket pathways.
 
 ## Strategic pillars
 1. Participation growth

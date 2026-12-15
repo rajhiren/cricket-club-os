@@ -25,11 +25,11 @@ Run the club transparently, safely and sustainably, with clear authority, record
 ## Committee structure
 | Role | Current owner | Primary responsibility |
 |---|---|---|
-| President | Hiren Raj | Leadership, strategy, external relationships, escalation |
-| Vice President | Zeeshan Aqeel | Support President, operational leadership |
-| Secretary | Haider Ali | Governance records, meetings, correspondence |
-| Treasurer | Asad Farooq | Budget, banking, payments, reporting |
-| Junior Coordinator | Harpreet Singh | Junior teams, parents, coaches, registrations |
+| President | [Confirm privately] | Leadership, strategy, external relationships, escalation |
+| Vice President | [Confirm privately] | Support President, operational leadership |
+| Secretary | [Confirm privately] | Governance records, meetings, correspondence |
+| Treasurer | [Confirm privately] | Budget, banking, payments, reporting |
+| Junior Coordinator | [Confirm privately] | Junior teams, parents, coaches, registrations |
 | Child Safety Officer | Vacant/confirm | Child safety compliance and reporting |
 | Women and Girls Coordinator | Vacant/confirm | Participation growth and pathway |
 | Marketing Coordinator | Vacant/confirm | Campaigns, social media and brand |
